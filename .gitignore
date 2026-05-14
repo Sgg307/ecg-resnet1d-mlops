@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+wandb/
+data/
+models/*.pt
+.env
+*.egg-info/
+dist/
+build/
