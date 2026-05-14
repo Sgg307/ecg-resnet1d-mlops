@@ -181,7 +181,7 @@ El contenedor incluye healthcheck integrado y se puede integrar en pipelines CI/
 | Repositorio GitHub | https://github.com/Sgg307/ecg-resnet1d-mlops |
 | Experimento W&B    | https://wandb.ai/sergio-garcia94-universidad-polit-cnica-de-madrid/ecg-resnet1d-mlops/runs/ye77sjnx?nw=nwusersergiogarcia94  |
 
-POR PROBLEMAS AL CREAR LA CUENTA NO CONSIGO PONER EL PROYECTO PÚBLICO, AQUÍ EL LINK DEL REPORT CON LAS GRAFICAS GENERADAS: https://wandb.ai/sergio-garcia94-universidad-polit-cnica-de-madrid/ecg-resnet1d-mlops/reports/MLOPS-Report--VmlldzoxNjg4NTE3NA
+POR PROBLEMAS AL CREAR LA CUENTA NO CONSIGO PONER EL PROYECTO PÚBLICO, AQUÍ EL LINK DEL REPORT CON LAS GRAFICAS GENERADAS: https://api.wandb.ai/links/sergio-garcia94-universidad-polit-cnica-de-madrid/vob4bcpr
 
 ---
 
